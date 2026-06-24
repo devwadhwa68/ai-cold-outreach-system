@@ -6,7 +6,7 @@ from email.mime.multipart import MIMEMultipart
 from langchain_groq import ChatGroq
 from langchain_core.messages import HumanMessage
 
-os.environ["GROQ_API_KEY"] = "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"
+os.environ["GROQ_API_KEY"] = os.getenv("GROQ_API_KEY")
 
 GMAIL = "devwadhwafeb@gmail.com"
 APP_PASSWORD = "adeljdcrecaphbvl"
