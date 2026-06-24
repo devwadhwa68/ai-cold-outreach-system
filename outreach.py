@@ -9,7 +9,7 @@ from langchain_core.messages import HumanMessage
 os.environ["GROQ_API_KEY"] = os.getenv("GROQ_API_KEY")
 
 GMAIL = "devwadhwafeb@gmail.com"
-APP_PASSWORD = "adeljdcrecaphbvl"
+APP_PASSWORD = os.getenv("APP_PASSWORD")
 
 llm = ChatGroq(model="llama-3.3-70b-versatile")
 df = pd.read_csv("leads.csv")
